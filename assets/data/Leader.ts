@@ -19,7 +19,7 @@ export interface LeaderProfile {
 const Leaders: LeaderProfile[] = [
   // Executive
   {
-    name: "Bello Emmanuel",
+    name: "Faleye Gift",
     position: "Executive President",
     tag: "Executive",
     image:
@@ -36,7 +36,7 @@ const Leaders: LeaderProfile[] = [
     level: "500",
   },
   {
-    name: "Faleye Gift",
+    name: "Adegoke Gbekeloeluwa Jude",
     position: "Vice President",
     tag: "Executive",
     image:
@@ -54,7 +54,7 @@ const Leaders: LeaderProfile[] = [
     level: "400",
   },
   {
-    name: "Popoola Jeremiah",
+    name: "Eitokpah Franklin Chidibere",
     position: "General Secretary",
     tag: "Executive",
     image:
@@ -71,7 +71,7 @@ const Leaders: LeaderProfile[] = [
     level: "400",
   },
   {
-    name: "Oduwale Victor",
+    name: "Chidolue Gosife Chidinudu",
     position: "Treasurer",
     tag: "Executive",
     image:
@@ -88,7 +88,7 @@ const Leaders: LeaderProfile[] = [
     level: "400",
   },
   {
-    name: "Ayeku Elizabeth ",
+    name: "Kujeeiro Joseph Korede ",
     position: "Financial Secretary",
     tag: "Executive",
     image:
@@ -105,7 +105,7 @@ const Leaders: LeaderProfile[] = [
     level: "400 ",
   },
   {
-    name: "Ajayi Ayodeji",
+    name: "Odede Ifeoluwa Sharon",
     position: "Social Director",
     tag: "Executive",
     image:
@@ -122,7 +122,7 @@ const Leaders: LeaderProfile[] = [
     level: "400 ",
   },
   {
-    name: "Keshinro Oluwatunmise ",
+    name: "Kalejaye Hamdaan Nifemi",
     position: "Welfare Director",
     tag: "Executive",
     image:
@@ -139,7 +139,7 @@ const Leaders: LeaderProfile[] = [
     level: "400",
   },
   {
-    name: "Oluwatosin Pleasant",
+    name: "Alli Enashinere Evidence",
     position: "Healthcare Director",
     tag: "Executive",
     image:
@@ -156,7 +156,7 @@ const Leaders: LeaderProfile[] = [
     level: "300",
   },
   {
-    name: "Itodo John",
+    name: "Oduyomi Treasure Ayomikun",
     position: "Sport Director",
     tag: "Executive",
     image:
@@ -173,7 +173,7 @@ const Leaders: LeaderProfile[] = [
     level: "400 ",
   },
   {
-    name: "Ozoudeh Kamsiyochukwu",
+    name: "Irinoye Semilore Timileyin",
     position: "Public Relations Officer",
     tag: "Executive",
 
@@ -191,7 +191,7 @@ const Leaders: LeaderProfile[] = [
     level: "300 ",
   },
   {
-    name: "Chidolue Gosife",
+    name: "Eleushi Adebowale ",
     position: "Auditor",
     tag: "Executive",
 
@@ -210,7 +210,7 @@ const Leaders: LeaderProfile[] = [
   },
 
   {
-    name: "Eitokpah Franklin ",
+    name: "Oyeyemi Oluwatobiloba Esther ",
     position: "Assistant General Secretary",
     tag: "Executive",
     image:
@@ -221,13 +221,14 @@ const Leaders: LeaderProfile[] = [
     snapchat: "",
     x: "https://x.com/marketwithfeco",
     instagram: "https://instagram.com/justfranklin__",
+    
     linkedin: "https://linkedin.com/in/e.frankl1n",
     faculty: "Medical Laboratory Science",
     department: "Medical Laboratory Science",
     level: "300",
   },
   {
-    name: "Oduyomi Treasure",
+    name: "Adeyemo Faith Moyinoluwa",
     position: "Asst Sport Director",
     tag: "Executive",
     image:
@@ -246,7 +247,7 @@ const Leaders: LeaderProfile[] = [
 
   // Legislative
   {
-    name: "Anokwute Victor",
+    name: "",
     position: "Senator President",
     tag: "Legislative",
     image:
