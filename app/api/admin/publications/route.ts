@@ -181,7 +181,9 @@ export async function POST(req: NextRequest) {
     }
 
     //  Helper function to extract URL from string or object
-    const extractUrl = (value: any): string | null => {
+    const extractUrl = (
+      value: string | { url?: string } | null | undefined,
+    ): string | null => {
       if (!value) return null;
       if (typeof value === "string") return value;
       if (typeof value === "object" && value.url) return value.url;

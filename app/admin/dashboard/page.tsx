@@ -35,8 +35,8 @@ export default function AdminDashboard() {
   const router = useRouter();
   const [events, setEvents] = useState<Event[]>([]);
   const [publications, setPublications] = useState<Publications[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
+  const [, setLoading] = useState(true);
+  const [, setError] = useState("");
 
   const fetchEvents = async () => {
     try {

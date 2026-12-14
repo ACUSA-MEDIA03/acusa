@@ -29,12 +29,13 @@ export default function NotFound() {
 
           <p className="text-[#808080] max-w-xl mx-auto mb-6 leading-relaxed">
             The <span className="font-semibold text-main">ACUSA ARK</span> —
-            the official vehicle of the Ajayi Crowther University Student Assembly —
+            the official vehicle of the Ajayi Crowther University Student Assembly 
             has arrived at this coordinate, but there&apos;s nothing mapped here.
           </p>
 
           <p className="text-[#808080] max-w-xl mx-auto mb-10">
             You may have followed an outdated route or entered an incorrect campus path.
+            
             Let&apos;s guide you back to familiar grounds.
           </p>
 
