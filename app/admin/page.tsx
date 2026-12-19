@@ -7,7 +7,7 @@ import Logo from "@/assets/Logo/logo.png"
 import AcusaMedia from "@/assets/Logo/media.jpg"
 export default function Admin() {
 
-  const { data: session, status } = useSession();
+  const { status } = useSession();
   const router = useRouter();
   
   useEffect(() => {
